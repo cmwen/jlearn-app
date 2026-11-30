@@ -2,13 +2,13 @@
 
 This folder contains an Astro-based documentation site for the repository, deployed to GitHub Pages.
 
-**Note**: This site uses Astro v5.15 and requires Node 18+ to run locally.
+The site uses Astro 7 and requires Node.js 22.23.4 or newer. GitHub Pages builds use Node.js 24.
 
 ## Quick Start
 
 ```bash
 cd astro
-npm install
+npm ci
 npm run dev      # Local development
 npm run build    # Generate dist/
 npm run preview  # Preview build
