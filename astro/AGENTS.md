@@ -25,7 +25,7 @@ const REPO_NAME = 'your-repo-name';
 
 ## Local environment & expectations
 
-- Node: use Node 18+ (see `package.json` engines field). The site uses Astro v5.15 — prefer `npm ci` to get supported versions.
+- The site uses Astro 7 and requires Node.js 22.23.4 or newer. GitHub Pages builds use Node.js 24. Use `npm ci` to install the locked versions.
 - Commands:
   - `npm ci` — install exact dependencies for CI
   - `npm install` — install locally for development

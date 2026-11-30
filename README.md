@@ -40,6 +40,8 @@ All detailed documentation is in the [`docs/`](./docs/README.md) folder:
 | [JSON Schemas](./docs/JSON_SCHEMAS.md) | Content format specifications |
 | [User Stories](./docs/USER_STORIES_MVP.md) | MVP requirements and acceptance criteria |
 
+The documentation website uses Node.js 24 in GitHub Pages CI. See the [Astro setup guide](./astro/README.md) for local builds.
+
 ---
 
 ## 🏗️ Architecture
