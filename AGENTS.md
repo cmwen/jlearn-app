@@ -32,8 +32,8 @@ This template includes 6 specialized GitHub Copilot agents:
 
 ## Key Technologies
 
-- **Framework**: Flutter 3.10.1+
-- **Language**: Dart 3.10.1+
+- **Framework**: Flutter 3.44.9 (CI pin)
+- **Language**: Dart 3.12+
 - **Build System**: Java 17, Gradle 8.0+ with parallel builds and caching
 - **Platform**: Android
 - **Package Manager**: pub (pubspec.yaml)
@@ -85,6 +85,8 @@ version: 1.0.0+1              # Update version
 - `android/app/build.gradle.kts`: Configure signing (see release workflow)
 
 ## Flutter Commands
+
+Keep the Flutter SDK pin aligned across the build, Copilot setup, CodeQL, release, and pre-release workflows.
 
 ### Basic Commands
 ```bash
